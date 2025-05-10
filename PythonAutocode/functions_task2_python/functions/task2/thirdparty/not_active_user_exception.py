@@ -1,0 +1,2 @@
+class NotActiveUserException(RuntimeError):
+    pass

@@ -1,0 +1,22 @@
+.header-style {
+    background-color: blue;
+    color: white;
+}
+
+.data-table-1 {
+    overflow-x: auto;
+    overflow-y: auto;
+}
+
+.my-range-slider .rc-slider-track {
+  background-color: #ff7f0e;  /* track between handles */
+}
+
+.my-range-slider .rc-slider-handle {
+  border-color: #1f77b4;      /* handle border color */
+  background-color: #1f77b4;  /* handle fill color */
+}
+
+.my-range-slider .rc-slider-rail {
+  background-color: #d3d3d3;  /* full slider line (before selection) */
+}
